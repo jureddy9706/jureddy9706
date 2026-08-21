@@ -1,8 +1,1 @@
-- 👋 Hi, I’m @Amireddy Nanduvardhan Reddy
-- 👨‍💻 All of my projects are available at https://github.com/jureddy9706 and https://www.kaggle.com/nanduvardhanreddy/code
-- 👯 I’m looking to collaborate on Data science
-- 📫 You can reach me Nanduamireddy@gmail.com
-<!---
-jureddy9706/jureddy9706 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Senior ML Engineer with depth across retrieval systems, ranking pipelines, and LLM inference optimization. I work across the full stack — from feature engineering and model training to GPU-accelerated serving and production deployment.
