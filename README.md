@@ -1,4 +1,4 @@
-⚡ Senior ML Engineer with depth across LLM inference optimization, retrieval systems, and ranking pipelines. 
+⚡ Senior ML Engineer with depth across LLM inference, optimization, retrieval systems, and ranking pipelines. 
 
 I work across the full stack — from feature engineering and model training to GPU-accelerated serving and production deployment.
 
